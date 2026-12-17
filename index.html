@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tính lương tham khảo NĐ 182/2026/NĐ-CP</title>
+<style>
+:root{--ink:#172c29;--muted:#586d66;--green:#17644d;--line:#d5e0d6;--bg:#f3f6ef;--panel:#fff;--gold:#956126}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+header{background:#e0ebdf;border-bottom:1px solid #cad9cc;padding:38px 24px 32px}header>div,main,footer{max-width:1060px;margin:auto}h1{font-size:clamp(23px,3.5vw,36px);line-height:1.2;margin:0 0 8px;letter-spacing:-.025em}header p{margin:0;color:var(--muted)}
+main{padding:24px 18px 40px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,.88fr);gap:24px;align-items:start}.inputs{min-width:0}
+section{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:18px 20px;margin-bottom:16px}h2{font-size:16px;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line);color:var(--green)}h3{font-size:13px;margin:17px 0 5px;color:var(--green)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.field{min-width:0}label{font-weight:600;display:block;margin-bottom:6px;font-size:13px}input,select,textarea{width:100%;font:inherit;color:var(--ink);background:white;border:1px solid #aabdb1;border-radius:4px;padding:10px;outline:none}input:focus,select:focus,textarea:focus{outline:2px solid #7bb39b;outline-offset:1px}
+small,.hint{display:block;color:var(--muted);font-size:12px;margin-top:5px;line-height:1.45}.tip{margin:12px 0 0;padding:10px 12px;background:#f4f5e7;border-left:3px solid #b58d4b;color:#71521f;font-size:12px}.span2{grid-column:1/-1}
+button{border:0;background:var(--green);color:white;font-size:15px;font-weight:600;line-height:1.3;font-family:inherit;padding:13px 18px;border-radius:4px;cursor:pointer}button:hover{background:#0f4c3a}button:focus-visible{outline:3px solid #92cdb4;outline-offset:2px}.primary{width:100%;font-size:16px}.result{position:sticky;top:14px;padding:0;overflow:hidden}.result h2{background:#213d32;color:white;margin:0;padding:18px 20px;border:0}.result-body{padding:16px 20px}.empty{color:var(--muted);padding:20px}.result-row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:7px 0;border-bottom:1px solid #edf1eb;font-size:13px}.result-row strong{font-variant-numeric:tabular-nums;white-space:nowrap}.zero{color:#7b8880}.subtotal{font-weight:700;background:#e8f0e6;padding:10px;margin:10px -4px}.deduct strong{color:#ac342e}.total{background:#17644d;color:white;padding:20px}.total small{color:#d8eee2}.total strong{display:block;font-size:clamp(26px,3vw,32px);font-variant-numeric:tabular-nums}.secondary{padding:16px 20px;display:grid;grid-template-columns:1fr 1.1fr;gap:24px;margin-top:22px;background:transparent;border:0;padding-left:0;padding-right:0}.secondary section{margin:0}.source a,footer a{color:var(--green);overflow-wrap:anywhere}.comment{border-top:1px solid var(--line);padding:10px 0;overflow-wrap:anywhere}.comment p{margin:5px 0;white-space:pre-wrap}.comment-form{display:grid;gap:10px}.comment-form button{justify-self:end}.note{font-size:12px;color:var(--muted)}footer{padding:0 18px 25px;font-size:12px;color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:780px){.workspace,.secondary{grid-template-columns:1fr}.result{position:static}.secondary{gap:16px}.grid{gap:12px}header{padding:28px 18px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}section{padding:16px}.result-body{padding:16px}.span2{grid-column:auto}}
+@media print{header{padding:8px;background:white}main{padding:0}.workspace{display:block}.inputs,.secondary,footer,.empty{display:none}.result{border:0;position:static}.total{background:white;color:var(--ink);border:2px solid var(--green)}.total small{color:var(--muted)}}
+</style></head><body>
+<header><div><h1>Tính lương tham khảo NĐ 182/2026/NĐ-CP</h1><p>Dành cho cán bộ, công chức, viên chức và lực lượng vũ trang — mẫu tính theo chế độ lương Nhà nước; công thức áp dụng cho nhà giáo.</p></div></header>
+<main>
+<div class="workspace"><form id="salaryForm" class="inputs" novalidate>
+<section><h2>Lương cơ bản</h2><div class="grid">
+<div class="field"><label for="lcs">Lương cơ sở (VNĐ)</label><select id="lcs"><option value="2340000">2.340.000 — Trước 01/07/2026</option><option selected value="2530000">2.530.000 — Từ 01/07/2026</option><option value="custom">Nhập tay...</option></select></div>
+<div class="field" id="customWrap" hidden><label for="lcsCustom">Nhập lương cơ sở</label><input id="lcsCustom" type="number" min="1" step="10000" value="2530000"></div>
+<div class="field"><label for="hsl">Hệ số lương</label><input id="hsl" type="number" min="0" step="0.01" value="4.0"><small>Ví dụ: 2,34 / 3,0 / 4,0 / 6,2</small></div>
+<div class="field"><label for="pcUuDai">PC ưu đãi nghề (%)</label><input id="pcUuDai" type="number" min="0" max="100" step="0.5" value="45"><small>Nhập tỷ lệ theo cấp học, đối tượng và địa bàn tại NĐ 182/2026; mầm non, tiểu học thông thường: 45%.</small></div>
+<div class="field"><label for="pctn">PC thâm niên nghề (%)</label><input id="pctn" type="number" min="0" step="1" value="14"><small>Đủ 5 năm: 5%; từ năm thứ 6 thêm 1%/năm.</small></div>
+<div class="field"><label for="pcvk">PC vượt khung (%)</label><input id="pcvk" type="number" min="0" step="1" value="0"><small>Nhập tỷ lệ được hưởng theo quyết định hiện hành.</small></div>
+<div class="field"><label for="pcBaoLuu">Hệ số chênh lệch bảo lưu (nếu có)</label><input id="pcBaoLuu" type="number" min="0" step="0.01" value="0"><small>Nhập 0 nếu không hưởng; bổ sung để tính đủ căn cứ ưu đãi và bảo hiểm.</small></div>
+</div></section>
+<section><h2>Phụ cấp chức vụ &amp; khu vực</h2><div class="grid">
+<div class="field"><label for="pccv">PC chức vụ (hệ số)</label><input id="pccv" type="number" min="0" step="0.05" value="0"><small>Tiểu học: tổ trưởng 0,20; tổ phó 0,15. Hiệu trưởng, phó hiệu trưởng theo hạng trường.</small></div>
+<div class="field"><label for="pckv">PC khu vực (hệ số)</label><select id="pckv"><option value="0">0 — Không hưởng</option><option>0.1</option><option>0.2</option><option>0.3</option><option>0.4</option><option>0.5</option><option>0.7</option><option value="1">1.0</option></select><small>Theo địa bàn công tác quy định.</small></div>
+</div><p class="tip">Phụ cấp chức vụ tính vào căn cứ đóng bảo hiểm; phụ cấp khu vực không tính vào căn cứ này.</p></section>
+<section><h2>Phụ cấp trách nhiệm công việc</h2><div class="grid">
+<div class="field"><label for="pcTrachNhiem">Hệ số phụ cấp trách nhiệm</label><input id="pcTrachNhiem" type="number" min="0" step="0.05" value="0"><small>Nhập 0 nếu không có. Chỉ nhập mức được hưởng theo quyết định.</small></div>
+<div class="field"><label for="trPreset">Gợi ý mức hệ số</label><select id="trPreset"><option value="">— Chọn để điền nhanh —</option><option value="0">Không áp dụng (0)</option><option value="0.1">0,1</option><option value="0.2">0,2</option><option value="0.3">0,3</option><option value="0.5">0,5</option></select></div>
+</div><p class="tip">PC = Lương cơ sở × hệ số; không tính đóng BHXH. Không mặc định áp dụng mức trách nhiệm tổ trưởng theo dự thảo.</p></section>
+<section><h2>Phụ cấp thu hút &amp; đặc biệt</h2><div class="grid">
+<div class="field"><label for="pcThuHut">PC thu hút (%)</label><select id="pcThuHut"><option value="0">0 — Không hưởng</option><option value="70">70%</option></select><small>Điều 4 NĐ 76/2019/NĐ-CP: thời gian thực tế tối đa 60 tháng.</small></div>
+<div class="field"><label for="pcDacBiet">PC đặc biệt (%)</label><select id="pcDacBiet"><option value="0">0 — Không hưởng</option><option value="30">30%</option><option value="50">50%</option><option value="100">100%</option></select><small>Chọn theo danh mục địa bàn được hưởng.</small></div>
+<div class="field span2"><label for="pcLauNam">PC công tác lâu năm vùng đặc biệt khó khăn (hệ số)</label><select id="pcLauNam"><option value="0">0 — Không hưởng</option><option value="0.5">0,5 — Từ 5 đến dưới 10 năm</option><option value="0.7">0,7 — Từ 10 đến dưới 15 năm</option><option value="1">1,0 — Từ 15 năm trở lên</option></select></div>
+</div><p class="tip">Chỉ nhập chế độ thực tế được hưởng. Thu hút, đặc biệt, lâu năm không thuộc căn cứ đóng BHXH theo chế độ lương Nhà nước. Không tự suy đoán đủ điều kiện hưởng đồng thời.</p></section>
+<button type="submit" class="primary">TÍNH LƯƠNG</button>
+<p class="note" id="error" role="alert" hidden></p>
+</form>
+<section class="result" id="ketQua"><h2>Chi tiết bảng lương</h2><p class="empty" id="empty">Nhập các thông tin và chọn Tính lương để xem kết quả.</p><div id="resultContent" hidden><div class="result-body" id="rows"></div><div class="total"><span>Thực nhận dự kiến</span><strong id="net">0 đ</strong><small>Chưa tính thuế TNCN, đoàn phí và các khoản khấu trừ khác. Kết quả mang tính tham khảo.</small></div></div></section>
+</div>
+<div class="secondary">
+<section class="source"><h2>Thông tin tác giả mẫu gốc</h2><strong>Thầy Ngô Tấn Phước</strong><p style="margin:4px 0">Trường Tiểu học Hòn Tre</p><a href="mailto:tieuhochontrekienhai@gmail.com">tieuhochontrekienhai@gmail.com</a><p class="note">Góp ý qua email hoặc phần bình luận. Cảm ơn tất cả!</p><a href="https://kekhacnguoi.github.io/TINH-LUONG-CB-CC-VC/" target="_blank" rel="noopener">Mở trang mẫu gốc</a><p class="note">Bản HTML độc lập hiệu chỉnh công thức, không phải bản phát hành của tác giả.</p></section>
+<section><h2>Ý kiến đóng góp</h2><form id="commentForm" class="comment-form"><label for="cmtName" hidden>Tên</label><input id="cmtName" placeholder="Tên của bạn *" maxlength="60" required><label for="cmtText" hidden>Ý kiến</label><textarea id="cmtText" placeholder="Nhập ý kiến, góp ý của bạn tại đây..." rows="3" required></textarea><button type="submit">Lưu bình luận</button></form><p class="note">Bình luận chỉ lưu trong trình duyệt này, không gửi lên trang gốc.</p><div id="commentsList"><p class="note">Chưa có bình luận nào.</p></div></section>
+</div>
+<footer><strong>Căn cứ tham khảo:</strong> NĐ 161/2026/NĐ-CP; Điều 5 NĐ 182/2026/NĐ-CP; Điều 4 NĐ 77/2021/NĐ-CP; Điều 31 Luật BHXH 2024; Điều 4–5 NĐ 76/2019/NĐ-CP; VBHN 02/VBHN-BNV năm 2026; VBHN 11/2026/VBHN-TT-BNV; TT 05/2005/TT-BNV; TT 33/2005/TT-BGDĐT và văn bản sửa đổi. Tác giả mẫu gốc: Thầy Ngô Tấn Phước — Trường Tiểu học Hòn Tre.</footer>
+</main>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString("vi-VN")+" đ";
+function calculate(p){
+ const salary=p.base*p.hs, position=p.base*p.cv, over=salary*p.vk/100, reserve=p.base*p.bl;
+ const basis=salary+position+over;
+ const preferred=(basis+reserve)*p.ud/100;
+ const seniority=basis*p.tn/100;
+ const region=p.base*p.kv, responsibility=p.base*p.tr;
+ const attraction=basis*p.th/100, special=basis*p.db/100, longTerm=p.base*p.ln;
+ const gross=salary+position+over+reserve+preferred+seniority+region+responsibility+attraction+special+longTerm;
+ const contributionBasis=salary+position+over+reserve+seniority;
+ const capped=Math.min(contributionBasis,20*p.base);
+ const social=capped*.08, health=capped*.015, unemployment=capped*.01;
+ return {salary,position,over,reserve,preferred,seniority,region,responsibility,attraction,special,longTerm,gross,contributionBasis,capped,social,health,unemployment,net:gross-social-health-unemployment};
+}
+function number(id){ const v=Number(byId(id).value); if(!Number.isFinite(v)||v<0||byId(id).value==="")throw Error("Vui lòng nhập số không âm hợp lệ.");return v; }
+function readInputs(){const base=byId("lcs").value==="custom"?number("lcsCustom"):number("lcs");if(base<=0)throw Error("Lương cơ sở phải lớn hơn 0.");return {base,hs:number("hsl"),ud:number("pcUuDai"),tn:number("pctn"),vk:number("pcvk"),cv:number("pccv"),kv:number("pckv"),tr:number("pcTrachNhiem"),th:number("pcThuHut"),db:number("pcDacBiet"),ln:number("pcLauNam"),bl:number("pcBaoLuu")};}
+function display(r){
+ const host=byId("rows"); host.replaceChildren();
+ function heading(s){let el=document.createElement("h3");el.textContent=s;host.append(el);}
+ function row(label,value,cls=""){const el=document.createElement("div");el.className="result-row "+cls+(value===0?" zero":"");const left=document.createElement("span"),right=document.createElement("strong");left.textContent=label;right.textContent=fmt(value);el.append(left,right);host.append(el);}
+ heading("Lương & phụ cấp cơ bản");row("Lương chính (LCS × hệ số)",r.salary);row("PC ưu đãi nghề",r.preferred);row("PC chức vụ",r.position);row("PC khu vực",r.region);row("PC thâm niên nghề",r.seniority);row("PC vượt khung",r.over);row("Chênh lệch bảo lưu",r.reserve);
+ heading("Phụ cấp đặc thù");row("PC trách nhiệm công việc",r.responsibility);row("PC thu hút",r.attraction);row("PC đặc biệt",r.special);row("PC công tác lâu năm",r.longTerm);
+ row("Tổng lương gộp",r.gross,"subtotal");
+ heading("Căn cứ đóng bảo hiểm");row("Lương chính",r.salary);row("+ PC chức vụ",r.position);row("+ PC thâm niên nghề",r.seniority);row("+ PC vượt khung",r.over);row("+ Chênh lệch bảo lưu",r.reserve);row("Tổng căn cứ đóng",r.contributionBasis,"subtotal");if(r.capped<r.contributionBasis)row("Căn cứ sau giới hạn",r.capped);
+ heading("Các khoản trích (người lao động đóng)");row("BHXH — 8%",-r.social,"deduct");row("BHYT — 1,5%",-r.health,"deduct");row("BHTN — 1%",-r.unemployment,"deduct");byId("net").textContent=fmt(r.net);byId("empty").hidden=true;byId("resultContent").hidden=false;
+}
+byId("lcs").addEventListener("change",()=>byId("customWrap").hidden=byId("lcs").value!=="custom");
+byId("trPreset").addEventListener("change",()=>{if(byId("trPreset").value!=="")byId("pcTrachNhiem").value=byId("trPreset").value;});
+byId("salaryForm").addEventListener("submit",e=>{e.preventDefault();try{if(!e.currentTarget.checkValidity()){e.currentTarget.reportValidity();return;}const r=calculate(readInputs());display(r);byId("error").hidden=true;if(innerWidth<781)byId("ketQua").scrollIntoView({behavior:"smooth",block:"start"});}catch(err){byId("error").textContent=err.message;byId("error").hidden=false;}});
+let comments=[];try{comments=JSON.parse(localStorage.getItem("salary_corrected_comments")||"[]");if(!Array.isArray(comments))comments=[];}catch{}
+function renderComments(){const list=byId("commentsList");list.replaceChildren();if(!comments.length){const p=document.createElement("p");p.className="note";p.textContent="Chưa có bình luận nào.";list.append(p);return;}for(const c of [...comments].reverse()){const el=document.createElement("div");el.className="comment";const name=document.createElement("strong");name.textContent=c.name;const date=document.createElement("small");date.textContent=c.date;const txt=document.createElement("p");txt.textContent=c.text;el.append(name,date,txt);list.append(el);}}
+byId("commentForm").addEventListener("submit",e=>{e.preventDefault();const name=byId("cmtName").value.trim(),text=byId("cmtText").value.trim();if(!name||!text)return;comments.push({name,text,date:new Date().toLocaleString("vi-VN")});try{localStorage.setItem("salary_corrected_comments",JSON.stringify(comments));}catch{}e.currentTarget.reset();renderComments();});
+renderComments();
+</script></body></html>
